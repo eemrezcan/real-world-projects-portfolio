@@ -1,0 +1,26 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# VS Code ayarları
+.vscode/
+
+# Sanal ortam
+venv/
+.venv/
+
+# Local env files
+.env
+.env.*
+!.env.example
+
+media/
+profile_images/
+system_photos/
+variant_photos/
+body.json
+deploy_backend.sh
+run.sh
+planlama fazları/
+.pytest_cache/
+planım/
